@@ -81,7 +81,7 @@ browser (such as Chrome or Chromium) is installed on the computer.
 
 Postcondition: The graph visualizing the selected tier is visible.
 
-### Test Case Number: ​I-1-00
+### Test Case Number: ​I-1-04
 **Author:** Ben Creighton
 
 **Name:** ​Changing the aggression tiers.
