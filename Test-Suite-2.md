@@ -27,3 +27,5 @@ browser (such as Chrome or Chromium) is installed on the computer.
 4. Select a different tier.
 
 Postcondition: The graph should animate a transition between the two tiers. That is, the bars should not disappear and animate up from the base.
+
+Illustration: ![animation](https://s3-us-west-2.amazonaws.com/s3.bencreighton.org/imgs/animatedgraphs.gif)
