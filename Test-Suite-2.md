@@ -14,7 +14,7 @@
 
 **Purpose:** ​To affirm that the graph animated correctly.
 
-**Precondition:**​ The computer is turned on and has an active connection to a network. A modern web
+**Precondition:**​ The computer is turned on and has an active connection to the Internet. A modern web
 browser (such as Chrome or Chromium) is installed on the computer.
 
 **Steps:**
