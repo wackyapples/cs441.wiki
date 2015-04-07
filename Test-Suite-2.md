@@ -4,9 +4,7 @@
 **Team Members:** ​Will Christiansen, Ben Creighton, Kyle Michel
 
 ## Setup Information:
-1. Go to the GitHub repo for the project, links are available in the Readme.
-https://github.com/wackyapples/cs441
-2. Disable any script-disabling or ad-blocking software. (if the graph doesn't show up)
+1. Disable any script-disabling or ad-blocking software. (if the graph doesn't show up)
 
 ## Tests:
 ### Test Case Number: ​I-2-00
